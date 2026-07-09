@@ -1,0 +1,49 @@
+{
+  "chat_id": "药_-_女_-01",
+  "chat_name": "药 - 女 -01",
+  "memory_summary": {
+    "summary": "作物:小麦；阶段:new_customer",
+    "updated_at": "2026-07-08T06:17:07.884743+00:00"
+  },
+  "user_profile": {
+    "customer_type": "",
+    "location": "",
+    "crops": [
+      {
+        "name": "小麦",
+        "area": "",
+        "growth_stage": ""
+      }
+    ],
+    "purchase_behavior": {
+      "main_concern": [],
+      "price_sensitive": null,
+      "decision_style": ""
+    }
+  },
+  "problem_history": [],
+  "product_history": {
+    "asked": [],
+    "purchased": []
+  },
+  "conversation_state": {
+    "stage": "new_customer",
+    "current_topic": "",
+    "last_intent": "crop_inquiry",
+    "next_action": "",
+    "need_follow_up": false
+  },
+  "conversation_history": [
+    {
+      "time": "2026-07-08T06:17:07.884743+00:00",
+      "customer_message": "?小麦呀",
+      "agent_reply": "大姐，小麦这块可以唠。你是想问小麦用啥产品，还是地里现在有啥情况呀？",
+      "intent": "crop_inquiry",
+      "knowledge_used": []
+    }
+  ],
+  "last_agent_reply": {
+    "content": "大姐，小麦这块可以唠。你是想问小麦用啥产品，还是地里现在有啥情况呀？",
+    "time": "2026-07-08T06:17:07.884743+00:00"
+  }
+}

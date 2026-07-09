@@ -1,0 +1,37 @@
+{
+  "wechat_more_info_three_dot_menu": {
+    "feature": "group_friend_adder",
+    "aliases": [
+      "three_dot_menu",
+      "more_info",
+      "更多信息"
+    ],
+    "description": "WeChat chat header top-right three-dot button used to open more information.",
+    "source_screenshot_path": "logs/screenshots/20260708T_mark_more_info_three_dot_menu_opencv.png",
+    "source_image_size": {
+      "width": 2670,
+      "height": 1518
+    },
+    "image_region": {
+      "x": 2583,
+      "y": 27,
+      "width": 72,
+      "height": 48
+    },
+    "image_center_point": {
+      "x": 2619,
+      "y": 51
+    },
+    "normalized_center": {
+      "x": 0.9816,
+      "y": 0.0336
+    },
+    "estimated_window_offset_from_last_logical_window": {
+      "window_width": 1512,
+      "window_height": 861,
+      "x": 1484,
+      "y": 29
+    },
+    "notes": "Use as visual calibration evidence only. Reconfirm against a fresh WeChat screenshot before clicking."
+  }
+}
